@@ -27,6 +27,6 @@ These handouts belong to Amirkabir University of Technology. The manuals state t
 | 8 | TCP and UDP analysis with ns-3 and Wireshark | [08-tcp-udp-ns3](08-tcp-udp-ns3) |
 | 9 | Static routing | [09-static-routing](09-static-routing) |
 
-Each lab folder has a short `README.md`. A session handout is `lab-manual.pdf`. Questions to answer before the session are `prelab.pdf`, except lab 4, whose questions are in `prelab.md`. Lab 1 has no prelab.
+Each lab folder has a short `README.md`. A session handout is `lab-manual.pdf`. Questions to answer before the session are `prelab.pdf`. Lab 1 has no prelab. The lab 4 prelab is the four questions supplied as text, saved as a PDF.
 
 The printed heading inside the lab 5 handout still says experiment 4. In this revised sequence it is lab 5, which matches its prelab.
